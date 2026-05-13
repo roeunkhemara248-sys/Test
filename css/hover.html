@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .box1{
+        width: 400px;
+        height: 400px;
+        background-color: red;
+        transition: all 0.3s ease-in;
+    }
+    .box1:hover{
+        background-color: aqua;
+        border-radius: 20px;
+    
+    }
+    .box1 .text{
+        color: black;
+        font-size: 50px;
+        text-align: center;
+        display: none;
+    }
+    .box1:hover .text{
+        color: blue;
+        display: block;
+    }
+    img{
+        width: 400px;
+        height: 350px;
+        border-radius: 20px;
+        display: none;
+    }
+    .box1:hover img{
+        display: block;
+    }
+</style>
+<body>
+    <div class="box1">
+        <p class="text">Hello all bro</p>
+        <img src="https://i.pinimg.com/736x/b7/be/84/b7be8412026a0b53e9669c136ba67331.jpg" alt="">
+    </div>
+</body>
+</html>

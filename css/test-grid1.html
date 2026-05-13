@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{
+        width: 100px;
+        height: 50px;
+        display: grid;
+        grid-template-rows: repeat(5, 40px);
+        grid-template-columns: repeat(5, 100px);
+        gap: 5px;
+    }
+    .parent div{
+        background-color: gainsboro;
+        text-align: center;
+        align-content: center;
+        font-family: 'Times New Roman', Times, serif;
+        border-radius: 5px;
+    }
+    .child1{
+        grid-row: span 2;
+        font-size: 20px;
+    }
+    .child2{
+        grid-column: span 3;
+        font-size: 20px;
+    }
+    .child3{
+        grid-row: span 2;
+        font-size: 20px;
+    }
+    .child4{
+        grid-column: span 2;
+        font-size: 20px;
+    }
+    .child5{
+        font-size: 20px;
+    }
+    .child7{
+        grid-column: span 2;
+    }
+    .child11{
+        grid-column: span 2;
+    }
+    .child14{
+        grid-column: span 5;
+    }
+    
+</style>
+<body>
+    <div class="parent">
+        <div class="child1">Day</div>
+        <div class="child2">Study Hour</div>
+        <div class="child3">Subjects</div>
+        <div class="child4">Start</div>
+        <div class="child5">End</div>
+        <div class="child6">Monday</div>
+        <div class="child7">8:00</div>
+        <div class="child8">9:00</div>
+        <div class="child9">Math</div>
+        <div class="child10">Tuesday</div>
+        <div class="child11">9:45</div>
+        <div class="child12">11:15</div>
+        <div class="child13">English</div>
+        <div class="child14">Total days: 2</div>
+    </div>
+</body>
+</html>

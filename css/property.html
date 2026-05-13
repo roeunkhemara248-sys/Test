@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- <style>
+    / Use transition /
+    .box1{
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+        transition: all 0.5s ease-in-out 1s;
+        transition: property duration timing-function delay;
+
+    }
+    .box1:hover{
+        background-color: red;
+    } 
+</style> -->
+
+<!-- <style>
+    / Use animation /
+    .box1{
+        width: 200px; 
+        height: 200px;
+        background-color: blue;
+        position: relative;
+    }
+    .test{
+        width: 50px;
+        height: 50px;
+        background-color: red;
+        position: absolute;
+        animation: test 0.7s ease-in-out infinite;
+    }
+    @keyframes test{
+        from{
+            width: 0px;
+            background-color: black;
+        }
+        to{
+            width: 100%;
+            background-color: yellow;
+        }
+    }
+</style> -->
+
+<style>
+    .box1{
+        width: 200px; 
+        height: 200px;
+        background-color: blue;
+        position: relative;
+    }
+    .test{
+        width: 50px;
+        height: 50px;
+        background-color: red;
+        position: absolute;
+        animation: test 2s ease-in-out infinite;
+    }
+    @keyframes test{
+        0%{
+            top: 0;
+            left: 0;
+            background-color: blueviolet;
+        }
+        25%{
+            top: 0;
+            left: calc(100% - 50px);
+            background-color: chartreuse;
+        }
+        50%{
+            top: calc(100% - 50px);
+            left: calc(100% - 50px);
+            background-color: yellow;
+        }
+        75%{
+            top: calc(100% - 50px);
+            left: 0;
+        }
+        100%{
+            top: 0;
+            left: 0;
+        }
+    }
+</style>
+<body>
+    <!-- / For trasition /
+    <div class="box1"></div> -->
+    
+    <!-- / For animation /
+    <div class="box1">
+        <div class="test"></div>
+    </div> -->
+
+    <div class="box1">
+        <div class="test"></div>
+    </div>
+</body>
+</html>

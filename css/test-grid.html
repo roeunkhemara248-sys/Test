@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{
+        width: 100px;
+        height: 50px;
+        display: grid;
+        grid-template-columns: repeat(6, 100px);
+        grid-template-rows: repeat(3, 50px);
+        gap: 5px;
+    }
+    .parent div{
+        text-align: center;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        background-color: aqua;
+    }
+    .child2{ 
+        grid-column: span 3;
+    }
+    .child3{
+        grid-column: span 2;
+    }
+    .child5{
+        grid-column: span 3;
+    }
+    .child6{
+        grid-column: span 2;
+    }
+    .child7{
+        grid-column: span 6;
+    }
+</style>
+<body>
+    <div class="parent">
+        <div class="child1">No</div>
+        <div class="child2">Name</div>
+        <div class="child3">Score</div>
+        <div class="child4">1</div>
+        <div class="child5">NANA</div>
+        <div class="child6">90</div>
+        <div class="child7">total Students: 1</div>
+    </div>
+</body>
+</html>

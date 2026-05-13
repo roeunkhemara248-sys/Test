@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.Linup{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    margin-top: 50px;
+}
+.GK{
+    width: 400px;
+    height: 700px;
+    border-radius: 0;
+    margin: auto;
+    margin-top: 50px;
+    border: 2px solid black;
+    background-color: aliceblue;
+}
+.CB-img{
+    width: 100%;
+    height: 50%;
+}
+.CB-img img{
+    width: 100%;
+}
+.GK{
+    width: 250px;
+    height: 400px;
+    background: blanchedalmond;
+    margin: auto;
+    box-shadow: 0 5px 5px gray;
+    border-radius: 5px;
+}
+.RB{
+    width: 100%;
+    height: 200px;
+    border-radius: 15px 15px 0 0;
+    padding: 20px;
+    
+}
+.RB button{
+    background-color: blue;
+    padding: 5px 15px;
+    margin: 5px;
+    color: white;
+    border-style: none;
+    border-radius: 5px;
+}

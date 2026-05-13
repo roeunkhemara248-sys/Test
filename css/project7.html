@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accusoft Dashboard</title>
+    <link rel="stylesheet" href="project7.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i> Accusoft
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class="fa-solid fa-gauge"></i> Dashboard</li>
+                <li><i class="fa-solid fa-users"></i> Customer</li>
+                <li><i class="fa-solid fa-briefcase"></i> Project</li>
+                <li><i class="fa-solid fa-cart-shopping"></i> Orders</li>
+                <li><i class="fa-solid fa-warehouse"></i> Inventory</li>
+                <li><i class="fa-solid fa-user-gear"></i> Accounts</li>
+                <li><i class="fa-solid fa-list-check"></i> Tasks</li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search here">
+                </div>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <h4>Riem Phanhareach</h4>
+                        <span>Super Admin</span>
+                    </div>
+                    <img src="https://via.placeholder.com/40" alt="Profile">
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="card stat-card">
+                    <div>
+                        <h3>72</h3>
+                        <p>Customers</p>
+                    </div>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="card stat-card">
+                    <div>
+                        <h3>82</h3>
+                        <p>Projects</p>
+                    </div>
+                    <i class="fa-solid fa-clipboard-list"></i>
+                </div>
+                <div class="card stat-card">
+                    <div>
+                        <h3>143</h3>
+                        <p>Orders</p>
+                    </div>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <div class="card stat-card income">
+                    <div>
+                        <h3>$2B</h3>
+                        <p>Income</p>
+                    </div>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+            </section>
+
+            <section class="content-grid">
+                <div class="card table-container">
+                    <div class="card-header">
+                        <h3>Recent Projects</h3>
+                        <button class="btn-see">See all &rarr;</button>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Project Title</th>
+                                <th>Department</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>UI/UX Design</td><td>UI Team</td><td><span class="dot review"></span> review</td></tr>
+                            <tr><td>Web Development</td><td>Frontend</td><td><span class="dot progress"></span> inprogress</td></tr>
+                            <tr><td>Ushop app</td><td>Mobile Team</td><td><span class="dot pending"></span> pending</td></tr>
+                            </tbody>
+                    </table>
+                </div>
+
+                <div class="card customer-list">
+                    <div class="card-header">
+                        <h3>New customers</h3>
